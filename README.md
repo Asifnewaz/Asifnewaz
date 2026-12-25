@@ -1,44 +1,30 @@
-<h1 align="center">Hi 👋, I'm Asif Newaz</h1>
+# Hi, I’m Asif Newaz 👋
 
-- 🔭 I’m currently working on iOS project
+I’m a software engineer in Frankfurt, Germany. I build native iOS and Android apps at **AVANTO VR Solutions** while studying for an **M.Sc. in High Integrity Systems** at Frankfurt University of Applied Sciences.
 
-- 🌱 I’m currently improving my Algorithm & Data Structure skills
+I started my career building an iOS digital wallet. Later, I worked on a GIF editor used by 3 million people, where I built real-time editing tools with Metal and added features using Apple Vision and the OpenAI API. These days, I work on ESYSYNC digital signage and FEELESTATE virtual property tours.
 
-- 👯 I’m looking to collaborate with **other content creators**
+## Projects to explore
 
-- 📫 How to reach me: [Email](mail.asifnewaz@gmail.com)
+### [Home Energy Coach](https://github.com/Asifnewaz/Personalized_Green_habit_Recommender/blob/development/docs/architecture.md)
 
-- ⚡ Fun fact **I love to play games.**
+When’s a good time to run the washing machine if you want to use cleaner electricity? Our university team built **Green Hours** to answer that question for students in shared flats.
 
-### Connect with me:
-<!-- ![Twitter Follow](https://img.shields.io/twitter/follow/measifnewaz?label=measifnewaz&logo=twitter&style=for-the-badge)
-![GitHub followers](https://img.shields.io/github/followers/Asifnewaz?logo=GitHub&style=for-the-badge) -->
-<a href="https://linkedin.com/in/measifnewaz" target="blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="Asifnewaz" height="22" width="22" /></a>
-![](https://komarev.com/ghpvc/?username=Asifnewaz&color=138D75&style=flat+square&label=Total+views)
+I led iOS development and UX design and built an hourly forecast of Germany’s grid carbon intensity in R. On the test set, the model’s mean absolute error was **28.8 g CO₂/kWh**, down from 86.5 for our best baseline.
 
+[Explore the forecasting experiments](https://github.com/Asifnewaz/Personalized_Green_habit_Recommender/blob/development/Software/r_analysis/README.md) · [See the database design](https://github.com/Asifnewaz/Personalized_Green_habit_Recommender/blob/development/Software/backend/DATABASE.md)
 
-### Languages and Tools:
+### [Real-time face recognition](https://github.com/Asifnewaz/RTFaceRecognition)
 
-<p align="left">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/swift/swift.png" alt="swift" width="22" height="22"/> <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/ios/ios.png" alt="iOS" width="22" height="22"/> 
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png" alt="cpp" width="22" height="22"/> 
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png" alt="flutter" width="22" height="22"/> 
-<img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="22" height="22"/>  
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="22" height="22"/> 
-<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="22" height="22"/>  
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="22" height="22"/>  
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" alt="java" width="22" height="22"/> 
-</p>
+I used Python and OpenCV to work with live webcam frames and Keras to build a convolutional neural network. The [training code](https://github.com/Asifnewaz/RTFaceRecognition/blob/main/TrainData.py) shows how I prepared 64 × 64 grayscale images, applied augmentation and saved the best model during validation.
 
+### [Snapi](https://github.com/Asifnewaz/Snapi)
 
-<!-- **Stats :**  Showing a github Ranking in BD  -->
-<!-- [![Asif's github ranking](https://github-readme-ranking.vercel.app/api/rank?username=Asifnewaz&country_code=bangladesh&theme=dark)](https://github.com/Muhammadsher/github-readme-ranking) -->
+A Swift networking package for iOS and macOS built on `URLSession` and `Codable`. I included a mock session so you can test how an app handles a timeout or a failed request without calling a live API.
 
+## Apps I’ve published
 
-### Statistics
-<!--<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asifnewaz&theme=dark&hide_langs_below=1" />-->
-<img src="https://github-readme-stats.vercel.app/api?username=Asifnewaz&&show_icons=true&title_color=ffffff&icon_color=a4c639&text_color=daf7dc&bg_color=151515">
+- [Inhale – Relax and Breathe](https://apps.apple.com/us/app/inhale-relax-and-breathe/id6789703935) — An animated ring and gentle haptics guide breathing exercises on iPhone and Apple Watch.
+- [Dice Roller 3D: RPG & Board](https://apps.apple.com/us/app/dice-roller-3d-rpg-board/id6761891413) — Tap to roll five types of dice for board games and tabletop RPGs.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Asifnewaz&" alt="Asifnewaz"/></p>
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Asifnewaz&theme=tokyonight) 
+[Connect with me on LinkedIn](https://www.linkedin.com/in/measifnewaz/) · [Email me](mailto:dev.asifnewaz@gmail.com)
